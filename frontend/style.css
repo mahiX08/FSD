@@ -1,0 +1,44 @@
+body {
+  background-color: #008a43;
+  text-align: center;
+  font-family: Arial;
+}
+
+h1 {
+  color: rgb(255, 163, 43);
+}
+
+button {
+  width: 180px;              /* proper width */
+  height: 50px;              /* proper height */
+  
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+
+  /* Balanced modern gradient */
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+
+  /* Center text nicely */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Smooth feel */
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Click */
+button:active {
+  transform: scale(0.96);
+}
